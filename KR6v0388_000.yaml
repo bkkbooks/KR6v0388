@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0388/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 酉陽雜俎選輯（前集、續集等六篇）
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0090.xml
+    old_id: B17n0090
+hash: sha256:3f94b7a8f3249de0d9606680f87a2a14f3f981f6dc0b30e2dbc8e303554a0d86

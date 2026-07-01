@@ -1,0 +1,176 @@
+canonical_identifier: bkk:krp/KR6v0388/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0388/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 酉陽雜俎選輯（前集、續集等六篇）
+  identifiers:
+    krp: KR6v0388
+    cbeta: B17n0090
+    cbeta_old_id: B17n0090
+    authorityid: CA0006174
+    json_key: B0090
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0090.xml
+    old_id: B17n0090
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0388_000-B.yaml, hash: 'sha256:3f94b7a8f3249de0d9606680f87a2a14f3f981f6dc0b30e2dbc8e303554a0d86'}
+  - {seq: 1, filename: KR6v0388_001-B.yaml, hash: 'sha256:42a6ebc7b145a0785f21812af5013f810f1b29df3e5ef546d67bb386a428a7f3'}
+  - {seq: 3, filename: KR6v0388_003-B.yaml, hash: 'sha256:c23066e72b3a5ef0e1cd3f0e7f160d0c28b935f561f3763f49d1123e090ccd19'}
+  - {seq: 4, filename: KR6v0388_004-B.yaml, hash: 'sha256:63b4a739534f617e59745657d9a8ee926b73c579d8504d9251ba25e1dda47f8d'}
+  - {seq: 5, filename: KR6v0388_005-B.yaml, hash: 'sha256:635cbe32bc026840c317ce6aa3b4c963a324c6d7772002bf5b490c9fbb9b05e2'}
+  - {seq: 6, filename: KR6v0388_006-B.yaml, hash: 'sha256:c52de7edc475ded3a92f7beaab4e8bb8b38b41c3de7d0b0af133658e5ea24c53'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0388_000-B.markers.yaml, hash: 'sha256:1fab5c2a37301524ddae185528f74848575303ea0b8605127114a3f71c20ce66'}
+  - {seq: 1, role: markers, filename: assets/KR6v0388_001-B.markers.yaml, hash: 'sha256:6bfb8b18233b1ed59b1ff7d6f0d483a85ea5fbf35e9efbc251fb7a3ed97a16ba'}
+  - {seq: 3, role: markers, filename: assets/KR6v0388_003-B.markers.yaml, hash: 'sha256:dff154ff7bfa29bb93a843b67499ad3d0b94acc63a50f3a2d0400d6b6571a1d4'}
+  - {seq: 4, role: markers, filename: assets/KR6v0388_004-B.markers.yaml, hash: 'sha256:2d0a7295479f118ce4d50c14795a9010021a8c415485cd0031bca51fe1f4a5fc'}
+  - {seq: 5, role: markers, filename: assets/KR6v0388_005-B.markers.yaml, hash: 'sha256:1a4cda3ce3eb5e31971fb64e409c8643eb1159ac96ce09940414be365e3b65e7'}
+  - {seq: 6, role: markers, filename: assets/KR6v0388_006-B.markers.yaml, hash: 'sha256:3ec999a121be2b961afa6c9a0fda8a30de1389e2d2db4bd0cd39c227b12d312b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 7155
+  label: 酉陽雜俎前集卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 貝編
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-mulu-2
+    span:
+    - body
+    - 4216
+    - 4216
+  label: 怪術
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0388_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 356
+  label: 酉陽雜俎前集卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0388_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 藝絕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0388_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 4159
+  label: 酉陽雜俎續集卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0388_B_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 寺塔記上
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0388_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 3565
+  label: 酉陽雜俎續集卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0388_B_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 寺塔記下
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-juan-start
+    span:
+    - body
+    - 0
+    - 6561
+  label: 酉陽雜俎續集卷之七
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 金剛經鳩異
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-2
+    span:
+    - body
+    - 4449
+    - 4449
+  label: 附錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-3
+    span:
+    - body
+    - 4449
+    - 4449
+  label: 《四庫全書總目》
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-4
+    span:
+    - body
+    - 4852
+    - 4852
+  label: 余嘉錫《四庫提要辨證》
+  type: mulu
+  level: 1
+hash: sha256:2037cba634211426f84ca0504f64db3f88a97c57e68ff871042db23c716dc5f7

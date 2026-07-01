@@ -1,0 +1,177 @@
+canonical_identifier: bkk:krp/KR6v0388/v1
+canonical_location: https://kanripo.org/bkk/KR6v0388/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 酉陽雜俎選輯（前集、續集等六篇）
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0090.xml
+    old_id: B17n0090
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0388_000.yaml, hash: 'sha256:3f94b7a8f3249de0d9606680f87a2a14f3f981f6dc0b30e2dbc8e303554a0d86'}
+  - {seq: 1, filename: KR6v0388_001.yaml, hash: 'sha256:9d0a43dc15742fa4c87806ea3a94e505c00dabfe94d2889f174463103c2b3f8c'}
+  - {seq: 3, filename: KR6v0388_003.yaml, hash: 'sha256:6c4a591de56df0d5451de8f277ef7eed961d4efb02c4e222231e03f4c5ad5019'}
+  - {seq: 4, filename: KR6v0388_004.yaml, hash: 'sha256:f0428720b2cae4d579b0705db3f655a66814784a595068713d2f3e2effa3134e'}
+  - {seq: 5, filename: KR6v0388_005.yaml, hash: 'sha256:a5cc87af8160bf3c7ac220d2174a5918e4ed65b4c93a3e1be3fe00da87cd51a1'}
+  - {seq: 6, filename: KR6v0388_006.yaml, hash: 'sha256:80aef5e8d3cf2e43e49d51a52b035bc0c8353bf678425f54551de2fcfb9654a4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0388_001.markers.yaml, hash: 'sha256:656da05558e6726be5911331585cae201ba08b6e8cb617d5c75921adcaa8e6e1'}
+  - {seq: 3, role: markers, filename: assets/KR6v0388_003.markers.yaml, hash: 'sha256:3f2311fc0f10126fcc276d02dff5438f088da75dd31674843faa284d8553a28a'}
+  - {seq: 4, role: markers, filename: assets/KR6v0388_004.markers.yaml, hash: 'sha256:c3304d6ef29dd04f02fa80917fd89a0c54a9e5071b703bea6c0778c8b19bda71'}
+  - {seq: 5, role: markers, filename: assets/KR6v0388_005.markers.yaml, hash: 'sha256:6dec40154ff3439cf22978f85140d1537ac5b19c6a9e2744d8a96cd1dfd7d196'}
+  - {seq: 6, role: markers, filename: assets/KR6v0388_006.markers.yaml, hash: 'sha256:f163c715c9c73ee642086b23e273d98b699839ff74fdaaf3dcb5dad89c8c1996'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 7155
+  label: 酉陽雜俎前集卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 貝編
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0388_B_001-mulu-2
+    span:
+    - body
+    - 4216
+    - 4216
+  label: 怪術
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0388_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 356
+  label: 酉陽雜俎前集卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0388_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 藝絕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0388_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 4159
+  label: 酉陽雜俎續集卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0388_B_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 寺塔記上
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0388_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 3565
+  label: 酉陽雜俎續集卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0388_B_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 寺塔記下
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-juan-start
+    span:
+    - body
+    - 0
+    - 6561
+  label: 酉陽雜俎續集卷之七
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 金剛經鳩異
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-2
+    span:
+    - body
+    - 4449
+    - 4449
+  label: 附錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-3
+    span:
+    - body
+    - 4449
+    - 4449
+  label: 《四庫全書總目》
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0388_B_006-mulu-4
+    span:
+    - body
+    - 4852
+    - 4852
+  label: 余嘉錫《四庫提要辨證》
+  type: mulu
+  level: 1
+hash: sha256:de8cb5f8825ccd057188b0e1397f12118e1fdf7c5d56f65e2fddeb63708dbacc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
